@@ -1,2 +1,6 @@
 .dotfile
+ignore.md
+*.md
+#ignore_dir
+test.txt
 
